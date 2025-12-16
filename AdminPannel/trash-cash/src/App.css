@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+       display: flex;
+       flex-direction: column;
+       width: 100%;
+       height: 100vh;
+}
+
+.AppHeader{
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 600px 25px 10px;
+    border-bottom: 1px solid rgba(0,0,0,0.20);
+}
+
+.AppFooter {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  z-index: 1000; /* Ensures the footer stays above other content */
+}
+.AppRoutes{
+  
+}
+
+.SideMenuAndPageContent{
+  display: flex;
+  flex: 1;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.SideMenu{
+  
+}
+.PageContent{
+
+  padding-left: 10px;
+  padding-top: 0px;
+  
+}
+/* ===== CUSTOM SCROLLBAR FOR TABLE ONLY ===== */
+.table-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.table-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+  background: #bdbdbd;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #8d8d8d;
+}
+
+/* Firefox support */
+.table-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #bdbdbd #f1f1f1;
+}
